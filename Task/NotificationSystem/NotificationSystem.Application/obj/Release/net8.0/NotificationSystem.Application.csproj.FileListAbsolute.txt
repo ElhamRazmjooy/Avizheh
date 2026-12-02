@@ -1,0 +1,16 @@
+D:\Elham\ElhamRazmjooy\Avizheh\Task\NotificationSystem\NotificationSystem.Application\bin\Release\net8.0\NotificationSystem.Application.deps.json
+D:\Elham\ElhamRazmjooy\Avizheh\Task\NotificationSystem\NotificationSystem.Application\bin\Release\net8.0\NotificationSystem.Application.dll
+D:\Elham\ElhamRazmjooy\Avizheh\Task\NotificationSystem\NotificationSystem.Application\bin\Release\net8.0\NotificationSystem.Application.pdb
+D:\Elham\ElhamRazmjooy\Avizheh\Task\NotificationSystem\NotificationSystem.Application\bin\Release\net8.0\NotificationSystem.Domain.dll
+D:\Elham\ElhamRazmjooy\Avizheh\Task\NotificationSystem\NotificationSystem.Application\bin\Release\net8.0\NotificationSystem.Domain.pdb
+D:\Elham\ElhamRazmjooy\Avizheh\Task\NotificationSystem\NotificationSystem.Application\obj\Release\net8.0\NotificationSystem.Application.csproj.AssemblyReference.cache
+D:\Elham\ElhamRazmjooy\Avizheh\Task\NotificationSystem\NotificationSystem.Application\obj\Release\net8.0\NotificationSystem.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Elham\ElhamRazmjooy\Avizheh\Task\NotificationSystem\NotificationSystem.Application\obj\Release\net8.0\NotificationSystem.Application.AssemblyInfoInputs.cache
+D:\Elham\ElhamRazmjooy\Avizheh\Task\NotificationSystem\NotificationSystem.Application\obj\Release\net8.0\NotificationSystem.Application.AssemblyInfo.cs
+D:\Elham\ElhamRazmjooy\Avizheh\Task\NotificationSystem\NotificationSystem.Application\obj\Release\net8.0\NotificationSystem.Application.csproj.CoreCompileInputs.cache
+D:\Elham\ElhamRazmjooy\Avizheh\Task\NotificationSystem\NotificationSystem.Application\obj\Release\net8.0\NotificationSystem.Application.sourcelink.json
+D:\Elham\ElhamRazmjooy\Avizheh\Task\NotificationSystem\NotificationSystem.Application\obj\Release\net8.0\Notifica.F64D512B.Up2Date
+D:\Elham\ElhamRazmjooy\Avizheh\Task\NotificationSystem\NotificationSystem.Application\obj\Release\net8.0\NotificationSystem.Application.dll
+D:\Elham\ElhamRazmjooy\Avizheh\Task\NotificationSystem\NotificationSystem.Application\obj\Release\net8.0\refint\NotificationSystem.Application.dll
+D:\Elham\ElhamRazmjooy\Avizheh\Task\NotificationSystem\NotificationSystem.Application\obj\Release\net8.0\NotificationSystem.Application.pdb
+D:\Elham\ElhamRazmjooy\Avizheh\Task\NotificationSystem\NotificationSystem.Application\obj\Release\net8.0\ref\NotificationSystem.Application.dll

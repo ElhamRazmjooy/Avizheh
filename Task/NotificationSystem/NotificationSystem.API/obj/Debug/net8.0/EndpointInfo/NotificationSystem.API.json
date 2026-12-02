@@ -14,21 +14,63 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/CreateNotificationCommand"
+                "$ref": "#/components/schemas/CreateNotificationRequest"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/CreateNotificationCommand"
+                "$ref": "#/components/schemas/CreateNotificationRequest"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/CreateNotificationCommand"
+                "$ref": "#/components/schemas/CreateNotificationRequest"
               }
             }
           }
         },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "get": {
+        "tags": [
+          "Notifications"
+        ],
+        "parameters": [
+          {
+            "name": "Status",
+            "in": "query",
+            "schema": {
+              "$ref": "#/components/schemas/NotificationStatus"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Notifications/{id}": {
+      "get": {
+        "tags": [
+          "Notifications"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
         "responses": {
           "200": {
             "description": "OK"
@@ -39,7 +81,7 @@
   },
   "components": {
     "schemas": {
-      "CreateNotificationCommand": {
+      "CreateNotificationRequest": {
         "type": "object",
         "properties": {
           "title": {
@@ -59,6 +101,15 @@
           }
         },
         "additionalProperties": false
+      },
+      "NotificationStatus": {
+        "enum": [
+          1,
+          2,
+          3
+        ],
+        "type": "integer",
+        "format": "int32"
       },
       "NotificationType": {
         "enum": [

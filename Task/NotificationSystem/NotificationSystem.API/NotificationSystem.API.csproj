@@ -7,6 +7,7 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <PackageReference Include="Mapster.DependencyInjection" Version="10.0.14" />
     <PackageReference Include="Microsoft.EntityFrameworkCore" Version="8.0.0" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="8.0.0">
       <PrivateAssets>all</PrivateAssets>
@@ -17,7 +18,8 @@
 
   <ItemGroup>
     <ProjectReference Include="..\NotificationSystem.Application\NotificationSystem.Application.csproj" />
-    <ProjectReference Include="..\NotificationSystem.Infrastructure\NotificationSystem.Infrastructure.csproj" />
+    <ProjectReference Include="..\NotificationSystem.Infrastructure.Persistence\NotificationSystem.Infrastructure.Sender.csproj" />
+    <ProjectReference Include="..\NotificationSystem.Infrastructure\NotificationSystem.Infrastructure.Persistence.csproj" />
   </ItemGroup>
 
 </Project>

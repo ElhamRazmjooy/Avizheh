@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "D:\\git\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.API\\NotificationSystem.API.csproj": {}
+    "D:\\Elham\\ElhamRazmjooy\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.API\\NotificationSystem.API.csproj": {}
   },
   "projects": {
-    "D:\\git\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.API\\NotificationSystem.API.csproj": {
+    "D:\\Elham\\ElhamRazmjooy\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.API\\NotificationSystem.API.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\git\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.API\\NotificationSystem.API.csproj",
+        "projectUniqueName": "D:\\Elham\\ElhamRazmjooy\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.API\\NotificationSystem.API.csproj",
         "projectName": "NotificationSystem.API",
-        "projectPath": "D:\\git\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.API\\NotificationSystem.API.csproj",
-        "packagesPath": "C:\\Users\\T A T\\.nuget\\packages\\",
-        "outputPath": "D:\\git\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.API\\obj\\",
+        "projectPath": "D:\\Elham\\ElhamRazmjooy\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.API\\NotificationSystem.API.csproj",
+        "packagesPath": "C:\\Users\\ZHA\\.nuget\\packages\\",
+        "outputPath": "D:\\Elham\\ElhamRazmjooy\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.API\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\T A T\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\ZHA\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -26,18 +26,21 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net8.0": {
-            "framework": "net8.0",
             "targetAlias": "net8.0",
             "projectReferences": {
-              "D:\\git\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Application\\NotificationSystem.Application.csproj": {
-                "projectPath": "D:\\git\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Application\\NotificationSystem.Application.csproj"
+              "D:\\Elham\\ElhamRazmjooy\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Application\\NotificationSystem.Application.csproj": {
+                "projectPath": "D:\\Elham\\ElhamRazmjooy\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Application\\NotificationSystem.Application.csproj"
               },
-              "D:\\git\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Infrastructure\\NotificationSystem.Infrastructure.csproj": {
-                "projectPath": "D:\\git\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Infrastructure\\NotificationSystem.Infrastructure.csproj"
+              "D:\\Elham\\ElhamRazmjooy\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Infrastructure.Persistence\\NotificationSystem.Infrastructure.Sender.csproj": {
+                "projectPath": "D:\\Elham\\ElhamRazmjooy\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Infrastructure.Persistence\\NotificationSystem.Infrastructure.Sender.csproj"
+              },
+              "D:\\Elham\\ElhamRazmjooy\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Infrastructure\\NotificationSystem.Infrastructure.Persistence.csproj": {
+                "projectPath": "D:\\Elham\\ElhamRazmjooy\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Infrastructure\\NotificationSystem.Infrastructure.Persistence.csproj"
               }
             }
           }
@@ -52,13 +55,16 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "10.0.400"
+        "SdkAnalysisLevel": "10.0.100"
       },
       "frameworks": {
         "net8.0": {
-          "framework": "net8.0",
           "targetAlias": "net8.0",
           "dependencies": {
+            "Mapster.DependencyInjection": {
+              "target": "Package",
+              "version": "[10.0.14, )"
+            },
             "Microsoft.EntityFrameworkCore": {
               "target": "Package",
               "version": "[8.0.0, )"
@@ -85,6 +91,24 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.22, 8.0.22]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Host.win-x64",
+              "version": "[8.0.22, 8.0.22]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.22, 8.0.22]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[8.0.22, 8.0.22]"
+            }
+          ],
           "frameworkReferences": {
             "Microsoft.AspNetCore.App": {
               "privateAssets": "none"
@@ -93,24 +117,24 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.400-preview.0.26322.102/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "D:\\git\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Application\\NotificationSystem.Application.csproj": {
+    "D:\\Elham\\ElhamRazmjooy\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Application\\NotificationSystem.Application.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\git\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Application\\NotificationSystem.Application.csproj",
+        "projectUniqueName": "D:\\Elham\\ElhamRazmjooy\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Application\\NotificationSystem.Application.csproj",
         "projectName": "NotificationSystem.Application",
-        "projectPath": "D:\\git\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Application\\NotificationSystem.Application.csproj",
-        "packagesPath": "C:\\Users\\T A T\\.nuget\\packages\\",
-        "outputPath": "D:\\git\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Application\\obj\\",
+        "projectPath": "D:\\Elham\\ElhamRazmjooy\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Application\\NotificationSystem.Application.csproj",
+        "packagesPath": "C:\\Users\\ZHA\\.nuget\\packages\\",
+        "outputPath": "D:\\Elham\\ElhamRazmjooy\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Application\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\T A T\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\ZHA\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -119,15 +143,15 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net8.0": {
-            "framework": "net8.0",
             "targetAlias": "net8.0",
             "projectReferences": {
-              "D:\\git\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Domain\\NotificationSystem.Domain.csproj": {
-                "projectPath": "D:\\git\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Domain\\NotificationSystem.Domain.csproj"
+              "D:\\Elham\\ElhamRazmjooy\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Domain\\NotificationSystem.Domain.csproj": {
+                "projectPath": "D:\\Elham\\ElhamRazmjooy\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Domain\\NotificationSystem.Domain.csproj"
               }
             }
           }
@@ -142,12 +166,25 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "10.0.400"
+        "SdkAnalysisLevel": "10.0.100"
       },
       "frameworks": {
         "net8.0": {
-          "framework": "net8.0",
           "targetAlias": "net8.0",
+          "dependencies": {
+            "Mapster": {
+              "target": "Package",
+              "version": "[10.0.14, )"
+            },
+            "Microsoft.Extensions.DependencyInjection": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.Extensions.Options": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",
@@ -159,29 +196,43 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.22, 8.0.22]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.22, 8.0.22]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[8.0.22, 8.0.22]"
+            }
+          ],
           "frameworkReferences": {
             "Microsoft.NETCore.App": {
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.400-preview.0.26322.102/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "D:\\git\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Domain\\NotificationSystem.Domain.csproj": {
+    "D:\\Elham\\ElhamRazmjooy\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Domain\\NotificationSystem.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\git\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Domain\\NotificationSystem.Domain.csproj",
+        "projectUniqueName": "D:\\Elham\\ElhamRazmjooy\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Domain\\NotificationSystem.Domain.csproj",
         "projectName": "NotificationSystem.Domain",
-        "projectPath": "D:\\git\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Domain\\NotificationSystem.Domain.csproj",
-        "packagesPath": "C:\\Users\\T A T\\.nuget\\packages\\",
-        "outputPath": "D:\\git\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Domain\\obj\\",
+        "projectPath": "D:\\Elham\\ElhamRazmjooy\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Domain\\NotificationSystem.Domain.csproj",
+        "packagesPath": "C:\\Users\\ZHA\\.nuget\\packages\\",
+        "outputPath": "D:\\Elham\\ElhamRazmjooy\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\T A T\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\ZHA\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -190,11 +241,11 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net8.0": {
-            "framework": "net8.0",
             "targetAlias": "net8.0",
             "projectReferences": {}
           }
@@ -209,11 +260,10 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "10.0.400"
+        "SdkAnalysisLevel": "10.0.100"
       },
       "frameworks": {
         "net8.0": {
-          "framework": "net8.0",
           "targetAlias": "net8.0",
           "imports": [
             "net461",
@@ -226,29 +276,43 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.22, 8.0.22]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.22, 8.0.22]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[8.0.22, 8.0.22]"
+            }
+          ],
           "frameworkReferences": {
             "Microsoft.NETCore.App": {
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.400-preview.0.26322.102/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "D:\\git\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Infrastructure\\NotificationSystem.Infrastructure.csproj": {
+    "D:\\Elham\\ElhamRazmjooy\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Infrastructure.Persistence\\NotificationSystem.Infrastructure.Sender.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\git\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Infrastructure\\NotificationSystem.Infrastructure.csproj",
-        "projectName": "NotificationSystem.Infrastructure",
-        "projectPath": "D:\\git\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Infrastructure\\NotificationSystem.Infrastructure.csproj",
-        "packagesPath": "C:\\Users\\T A T\\.nuget\\packages\\",
-        "outputPath": "D:\\git\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Infrastructure\\obj\\",
+        "projectUniqueName": "D:\\Elham\\ElhamRazmjooy\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Infrastructure.Persistence\\NotificationSystem.Infrastructure.Sender.csproj",
+        "projectName": "NotificationSystem.Infrastructure.Sender",
+        "projectPath": "D:\\Elham\\ElhamRazmjooy\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Infrastructure.Persistence\\NotificationSystem.Infrastructure.Sender.csproj",
+        "packagesPath": "C:\\Users\\ZHA\\.nuget\\packages\\",
+        "outputPath": "D:\\Elham\\ElhamRazmjooy\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Infrastructure.Persistence\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\T A T\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\ZHA\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -257,18 +321,18 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net8.0": {
-            "framework": "net8.0",
             "targetAlias": "net8.0",
             "projectReferences": {
-              "D:\\git\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Application\\NotificationSystem.Application.csproj": {
-                "projectPath": "D:\\git\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Application\\NotificationSystem.Application.csproj"
+              "D:\\Elham\\ElhamRazmjooy\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Application\\NotificationSystem.Application.csproj": {
+                "projectPath": "D:\\Elham\\ElhamRazmjooy\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Application\\NotificationSystem.Application.csproj"
               },
-              "D:\\git\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Domain\\NotificationSystem.Domain.csproj": {
-                "projectPath": "D:\\git\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Domain\\NotificationSystem.Domain.csproj"
+              "D:\\Elham\\ElhamRazmjooy\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Domain\\NotificationSystem.Domain.csproj": {
+                "projectPath": "D:\\Elham\\ElhamRazmjooy\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Domain\\NotificationSystem.Domain.csproj"
               }
             }
           }
@@ -283,13 +347,117 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "10.0.400"
+        "SdkAnalysisLevel": "10.0.100"
       },
       "frameworks": {
         "net8.0": {
-          "framework": "net8.0",
           "targetAlias": "net8.0",
           "dependencies": {
+            "MailKit": {
+              "target": "Package",
+              "version": "[5.0.0, )"
+            },
+            "Microsoft.Extensions.Options": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.22, 8.0.22]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.22, 8.0.22]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[8.0.22, 8.0.22]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Elham\\ElhamRazmjooy\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Infrastructure\\NotificationSystem.Infrastructure.Persistence.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Elham\\ElhamRazmjooy\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Infrastructure\\NotificationSystem.Infrastructure.Persistence.csproj",
+        "projectName": "NotificationSystem.Infrastructure.Persistence",
+        "projectPath": "D:\\Elham\\ElhamRazmjooy\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Infrastructure\\NotificationSystem.Infrastructure.Persistence.csproj",
+        "packagesPath": "C:\\Users\\ZHA\\.nuget\\packages\\",
+        "outputPath": "D:\\Elham\\ElhamRazmjooy\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Infrastructure\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\ZHA\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "D:\\Elham\\ElhamRazmjooy\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Application\\NotificationSystem.Application.csproj": {
+                "projectPath": "D:\\Elham\\ElhamRazmjooy\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Application\\NotificationSystem.Application.csproj"
+              },
+              "D:\\Elham\\ElhamRazmjooy\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Domain\\NotificationSystem.Domain.csproj": {
+                "projectPath": "D:\\Elham\\ElhamRazmjooy\\Avizheh\\Task\\NotificationSystem\\NotificationSystem.Domain\\NotificationSystem.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "MailKit": {
+              "target": "Package",
+              "version": "[5.0.0, )"
+            },
+            "Mapster": {
+              "target": "Package",
+              "version": "[10.0.14, )"
+            },
             "Microsoft.EntityFrameworkCore": {
               "target": "Package",
               "version": "[8.0.0, )"
@@ -316,12 +484,26 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.22, 8.0.22]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.22, 8.0.22]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[8.0.22, 8.0.22]"
+            }
+          ],
           "frameworkReferences": {
             "Microsoft.NETCore.App": {
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.400-preview.0.26322.102/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

@@ -1,4 +1,4 @@
-﻿using NotificationSystem.Domain.Enums;
+﻿ using NotificationSystem.Domain.Enums;
 
 namespace NotificationSystem.Application.Notifications.Commands
 {

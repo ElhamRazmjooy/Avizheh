@@ -1,0 +1,12 @@
+D:\Elham\ElhamRazmjooy\Avizheh\Task\NotificationSystem\NotificationSystem.Domain\bin\Release\net8.0\NotificationSystem.Domain.deps.json
+D:\Elham\ElhamRazmjooy\Avizheh\Task\NotificationSystem\NotificationSystem.Domain\bin\Release\net8.0\NotificationSystem.Domain.dll
+D:\Elham\ElhamRazmjooy\Avizheh\Task\NotificationSystem\NotificationSystem.Domain\bin\Release\net8.0\NotificationSystem.Domain.pdb
+D:\Elham\ElhamRazmjooy\Avizheh\Task\NotificationSystem\NotificationSystem.Domain\obj\Release\net8.0\NotificationSystem.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Elham\ElhamRazmjooy\Avizheh\Task\NotificationSystem\NotificationSystem.Domain\obj\Release\net8.0\NotificationSystem.Domain.AssemblyInfoInputs.cache
+D:\Elham\ElhamRazmjooy\Avizheh\Task\NotificationSystem\NotificationSystem.Domain\obj\Release\net8.0\NotificationSystem.Domain.AssemblyInfo.cs
+D:\Elham\ElhamRazmjooy\Avizheh\Task\NotificationSystem\NotificationSystem.Domain\obj\Release\net8.0\NotificationSystem.Domain.csproj.CoreCompileInputs.cache
+D:\Elham\ElhamRazmjooy\Avizheh\Task\NotificationSystem\NotificationSystem.Domain\obj\Release\net8.0\NotificationSystem.Domain.sourcelink.json
+D:\Elham\ElhamRazmjooy\Avizheh\Task\NotificationSystem\NotificationSystem.Domain\obj\Release\net8.0\NotificationSystem.Domain.dll
+D:\Elham\ElhamRazmjooy\Avizheh\Task\NotificationSystem\NotificationSystem.Domain\obj\Release\net8.0\refint\NotificationSystem.Domain.dll
+D:\Elham\ElhamRazmjooy\Avizheh\Task\NotificationSystem\NotificationSystem.Domain\obj\Release\net8.0\NotificationSystem.Domain.pdb
+D:\Elham\ElhamRazmjooy\Avizheh\Task\NotificationSystem\NotificationSystem.Domain\obj\Release\net8.0\ref\NotificationSystem.Domain.dll

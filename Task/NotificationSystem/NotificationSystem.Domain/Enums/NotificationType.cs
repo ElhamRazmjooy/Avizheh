@@ -2,7 +2,7 @@
 {
     public enum NotificationType
     {
-        SMS = 1,
+        Sms = 1,
         Email = 2
     }
 }

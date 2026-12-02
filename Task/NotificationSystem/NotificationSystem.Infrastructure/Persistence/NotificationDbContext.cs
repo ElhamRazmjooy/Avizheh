@@ -3,12 +3,32 @@ using NotificationSystem.Domain.Entities;
 
 namespace NotificationSystem.Infrastructure.Persistence
 {
-    public class NotificationDbContext : DbContext
+    public class NotificationDbContext(DbContextOptions<NotificationDbContext> options) : DbContext(options)
     {
-        public NotificationDbContext(DbContextOptions<NotificationDbContext> options) : base(options)
+        public DbSet<NotificationEntity> Notifications { get; set; }
+        public DbSet<NotificationAttemptEntity> NotificationAttempts { get; set; }
+        protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
+            base.OnModelCreating(modelBuilder);
+            modelBuilder.Entity<NotificationEntity>(entity =>
+            {
+                entity.HasKey(x => x.Id);
+
+                entity.HasMany(x => x.Attempts)
+                    .WithOne()
+                    .HasForeignKey(x => x.NotificationId)
+                    .OnDelete(DeleteBehavior.Cascade);
+
+                entity.Property(x => x.Title).IsRequired();
+                entity.Property(x => x.Message).IsRequired();
+                entity.Property(x => x.Receiver).IsRequired();
+
+            });
+            modelBuilder.Entity<NotificationAttemptEntity>(entity =>
+            {
+                entity.HasKey(x => x.Id);
+                entity.Property(x => x.AttemptDate).IsRequired();
+            });
         }
-        public DbSet<Notification> Notifications { get; set; }
-        public DbSet<NotificationAttempt> NotificationAttempts { get; set; }
     }
 }

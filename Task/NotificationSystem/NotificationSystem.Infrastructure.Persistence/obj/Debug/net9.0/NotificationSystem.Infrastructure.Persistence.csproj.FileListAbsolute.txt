@@ -1,0 +1,12 @@
+D:\Elham\ElhamRazmjooy\Avizheh\Task\NotificationSystem\NotificationSystem.Infrastructure.Persistence\bin\Debug\net9.0\NotificationSystem.Infrastructure.Persistence.deps.json
+D:\Elham\ElhamRazmjooy\Avizheh\Task\NotificationSystem\NotificationSystem.Infrastructure.Persistence\bin\Debug\net9.0\NotificationSystem.Infrastructure.Persistence.dll
+D:\Elham\ElhamRazmjooy\Avizheh\Task\NotificationSystem\NotificationSystem.Infrastructure.Persistence\bin\Debug\net9.0\NotificationSystem.Infrastructure.Persistence.pdb
+D:\Elham\ElhamRazmjooy\Avizheh\Task\NotificationSystem\NotificationSystem.Infrastructure.Persistence\obj\Debug\net9.0\NotificationSystem.Infrastructure.Persistence.GeneratedMSBuildEditorConfig.editorconfig
+D:\Elham\ElhamRazmjooy\Avizheh\Task\NotificationSystem\NotificationSystem.Infrastructure.Persistence\obj\Debug\net9.0\NotificationSystem.Infrastructure.Persistence.AssemblyInfoInputs.cache
+D:\Elham\ElhamRazmjooy\Avizheh\Task\NotificationSystem\NotificationSystem.Infrastructure.Persistence\obj\Debug\net9.0\NotificationSystem.Infrastructure.Persistence.AssemblyInfo.cs
+D:\Elham\ElhamRazmjooy\Avizheh\Task\NotificationSystem\NotificationSystem.Infrastructure.Persistence\obj\Debug\net9.0\NotificationSystem.Infrastructure.Persistence.csproj.CoreCompileInputs.cache
+D:\Elham\ElhamRazmjooy\Avizheh\Task\NotificationSystem\NotificationSystem.Infrastructure.Persistence\obj\Debug\net9.0\NotificationSystem.Infrastructure.Persistence.sourcelink.json
+D:\Elham\ElhamRazmjooy\Avizheh\Task\NotificationSystem\NotificationSystem.Infrastructure.Persistence\obj\Debug\net9.0\NotificationSystem.Infrastructure.Persistence.dll
+D:\Elham\ElhamRazmjooy\Avizheh\Task\NotificationSystem\NotificationSystem.Infrastructure.Persistence\obj\Debug\net9.0\refint\NotificationSystem.Infrastructure.Persistence.dll
+D:\Elham\ElhamRazmjooy\Avizheh\Task\NotificationSystem\NotificationSystem.Infrastructure.Persistence\obj\Debug\net9.0\NotificationSystem.Infrastructure.Persistence.pdb
+D:\Elham\ElhamRazmjooy\Avizheh\Task\NotificationSystem\NotificationSystem.Infrastructure.Persistence\obj\Debug\net9.0\ref\NotificationSystem.Infrastructure.Persistence.dll
